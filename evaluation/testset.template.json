@@ -1,0 +1,23 @@
+[
+  {
+    "question": "Which dataset was used in the study?",
+    "answerable": true,
+    "source": "replace_with_actual_filename.pdf",
+    "evidence": ["copy exact 3-6 word phrase"],
+    "reference": "Write the correct answer in one or two sentences."
+  },
+  {
+    "question": "What accuracy did the proposed method achieve?",
+    "answerable": true,
+    "source": "replace_with_actual_filename.pdf",
+    "evidence": ["replace with exact number or phrase"],
+    "reference": "Write the correct answer in one or two sentences."
+  },
+  {
+    "question": "Who won the football world cup in 2022?",
+    "answerable": false,
+    "source": "",
+    "evidence": [],
+    "reference": ""
+  }
+]
