@@ -85,7 +85,7 @@ if password and not st.session_state.get("authed"):
     elif pw: st.error("Incorrect password.")
     st.stop()
 
-if PUBLIC:
+if PUBLIC and not os.getenv("GEMINI_API_KEY"):
     if not st.session_state.get("user_key"):
         st.title("📚 ResearchIntel Pro")
         st.caption(SUBTITLE)
@@ -525,7 +525,7 @@ elif page == "📊 Evaluate":
     render_eval(store, files, k, threshold)
 
 elif page == "🔗 DOI Tools":
-    render_doi()
+    render_doi(index_file, UPLOAD_DIR)
 
 else:
     st.markdown("**Answers**")
