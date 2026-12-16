@@ -547,7 +547,7 @@ else:
         save_chats()
         new_chat()
         st.rerun()
-    if PUBLIC:
+    if PUBLIC and not os.getenv("GEMINI_API_KEY"):
         st.divider()
         st.caption("You are using your own Gemini key. Your papers stay only in this visit.")
         if st.button("Change API key"):
